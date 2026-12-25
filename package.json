@@ -1,0 +1,26 @@
+{
+  "name": "rajutrute",
+  "private": true,
+  "license": "AGPL-3.0-only",
+  "version": "0.0.1",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test \"tests/*.test.js\"",
+    "build:data": "node scripts/build-data.js"
+  },
+  "dependencies": {
+    "@mdi/js": "7.4.47",
+    "maplibre-gl": "6.23.1",
+    "osm-api": "4.0.1",
+    "vue": "3.5.48",
+    "vuetify": "4.4.2"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "6.1.2",
+    "vite": "8.4.5",
+    "vite-plugin-vuetify": "2.1.3"
+  }
+}

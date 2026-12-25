@@ -1,0 +1,34 @@
+# Refreshes public/stations.json through a pull request. NOT tested on GitHub yet, so it runs only by hand
+# (Actions tab, Run workflow). Turn the weekly schedule back on after a good manual run.
+name: Refresh stations
+on:
+  # schedule:
+  #   - cron: '17 19 * * 6' # Sunday 02:17 in Jakarta
+  workflow_dispatch:
+permissions:
+  contents: write
+  pull-requests: write
+jobs:
+  stations:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
+        with: { python-version: '3.13' }
+      - run: pip install "osmium>=4"
+      # Java, Sumatra and Sulawesi (about 1.3 GB together). The extracts live only on this runner and are never committed.
+      - name: Download the extracts
+        run: |
+          for r in java sumatra sulawesi; do
+            curl -fL --retry 3 -o "$RUNNER_TEMP/$r.osm.pbf" "https://download.geofabrik.de/asia/indonesia/$r/$r-latest.osm.pbf"
+          done
+      - run: python scripts/build-stations.py "$RUNNER_TEMP/java.osm.pbf" "$RUNNER_TEMP/sumatra.osm.pbf" "$RUNNER_TEMP/sulawesi.osm.pbf" public/stations.json
+      - name: Open a pull request when something changed
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          git diff --quiet -- public/stations.json && git ls-files --error-unmatch public/stations.json && exit 0
+          git config user.name "stations-bot" && git config user.email "stations-bot@users.noreply.github.com"
+          git checkout -B stations-update && git add public/stations.json && git commit -m "Refresh station list"
+          git push -f origin stations-update
+          gh pr view stations-update --json state -q .state | grep -q OPEN || gh pr create --fill

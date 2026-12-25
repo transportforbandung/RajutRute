@@ -1,0 +1,261 @@
+[
+ {
+  "mode": "bus",
+  "name": "Angkot Kabupaten Bandung",
+  "area": [
+   "id-jw"
+  ],
+  "tags": {
+   "network": "Angkot Kabupaten Bandung"
+  }
+ },
+ {
+  "mode": "bus",
+  "name": "Angkot Kota Bandung",
+  "area": [
+   "id-jw"
+  ],
+  "tags": {
+   "network": "Angkot Kota Bandung"
+  }
+ },
+ {
+  "mode": "bus",
+  "name": "Angkot Kota Cimahi",
+  "area": [
+   "id-jw"
+  ],
+  "tags": {
+   "network": "Angkot Kota Cimahi"
+  }
+ },
+ {
+  "mode": "bus",
+  "name": "Angkot Kota Medan",
+  "area": [
+   "id-sm"
+  ],
+  "tags": {
+   "network": "Angkot Kota Medan"
+  }
+ },
+ {
+  "mode": "bus",
+  "name": "Angkot Lintas Bandung Raya",
+  "area": [
+   "id-jw"
+  ],
+  "tags": {
+   "network": "Angkot Lintas Bandung Raya"
+  }
+ },
+ {
+  "mode": "bus",
+  "name": "Angkot Lintas Kota Bandung",
+  "area": [
+   "id-jw"
+  ],
+  "tags": {
+   "network": "Angkot Lintas Kota Bandung"
+  }
+ },
+ {
+  "mode": "bus",
+  "name": "AngkotMajalengka",
+  "area": [
+   "id-jw"
+  ],
+  "tags": {
+   "network": "AngkotMajalengka"
+  }
+ },
+ {
+  "mode": "bus",
+  "name": "AngkotSumedang",
+  "area": [
+   "id-jw"
+  ],
+  "tags": {
+   "network": "AngkotSumedang"
+  }
+ },
+ {
+  "mode": "bus",
+  "name": "Angkutan Tangerang",
+  "area": [
+   "id-jw"
+  ],
+  "tags": {
+   "network": "Angkutan Tangerang"
+  }
+ },
+ {
+  "mode": "bus",
+  "name": "BSD Link",
+  "area": [
+   "id-jw"
+  ],
+  "tags": {
+   "network": "BSD Link",
+   "network:wikidata": "Q121247879"
+  }
+ },
+ {
+  "mode": "bus",
+  "name": "Metro Jabar Trans",
+  "area": [
+   "id-jw"
+  ],
+  "tags": {
+   "network": "Metro Jabar Trans",
+   "network:wikidata": "Q112132170"
+  }
+ },
+ {
+  "mode": "bus",
+  "name": "Trans Jogja",
+  "area": [
+   "id-jw"
+  ],
+  "tags": {
+   "network": "Trans Jogja",
+   "network:wikidata": "Q4263106"
+  }
+ },
+ {
+  "mode": "bus",
+  "name": "Trans Metro Bandung",
+  "area": [
+   "id-jw"
+  ],
+  "tags": {
+   "network": "Trans Metro Bandung",
+   "network:wikidata": "Q12522252"
+  }
+ },
+ {
+  "mode": "bus",
+  "name": "Trans Semarang",
+  "area": [
+   "id-jw"
+  ],
+  "tags": {
+   "network": "Trans Semarang",
+   "network:wikidata": "Q12522247"
+  }
+ },
+ {
+  "mode": "bus",
+  "name": "Transjakarta",
+  "area": [
+   "id-jw"
+  ],
+  "tags": {
+   "network": "Transjakarta",
+   "network:wikidata": "Q1671143"
+  }
+ },
+ {
+  "mode": "ferry",
+  "name": "ASDP",
+  "area": [
+   "id"
+  ],
+  "tags": {
+   "network": "ASDP",
+   "network:wikidata": "Q97671497"
+  }
+ },
+ {
+  "mode": "ferry",
+  "name": "Dharma Indah",
+  "area": [
+   "id-ml"
+  ],
+  "tags": {
+   "network": "Dharma Indah"
+  }
+ },
+ {
+  "mode": "ferry",
+  "name": "Pelni",
+  "area": [
+   "id"
+  ],
+  "tags": {
+   "network": "Pelni",
+   "network:wikidata": "Q1393397"
+  }
+ },
+ {
+  "mode": "light_rail",
+  "name": "LRT Jabodebek",
+  "area": [
+   "id"
+  ],
+  "tags": {
+   "network": "LRT Jabodebek",
+   "network:wikidata": "Q20427104"
+  }
+ },
+ {
+  "mode": "light_rail",
+  "name": "LRT Jakarta",
+  "area": [
+   "id"
+  ],
+  "tags": {
+   "network": "LRT Jakarta",
+   "network:wikidata": "Q56810702"
+  }
+ },
+ {
+  "mode": "subway",
+  "name": "MRT Jakarta",
+  "area": [
+   "id-jw"
+  ],
+  "tags": {
+   "network": "MRT Jakarta",
+   "network:short": "MRTJ",
+   "network:wikidata": "Q3333785",
+   "operator": "MRT Jakarta",
+   "operator:wikidata": "Q3333785"
+  }
+ },
+ {
+  "mode": "train",
+  "name": "KAI",
+  "area": [
+   "id-jw",
+   "id-sm"
+  ],
+  "tags": {
+   "network": "KAI",
+   "network:wikidata": "Q2745027"
+  }
+ },
+ {
+  "mode": "train",
+  "name": "KAI Bandara",
+  "area": [
+   "id-jw",
+   "id-sm"
+  ],
+  "tags": {
+   "network": "KAI Bandara",
+   "network:wikidata": "Q19752643"
+  }
+ },
+ {
+  "mode": "train",
+  "name": "KAI Commuter",
+  "area": [
+   "id-jw"
+  ],
+  "tags": {
+   "network": "KAI Commuter",
+   "network:wikidata": "Q12501611"
+  }
+ }
+]

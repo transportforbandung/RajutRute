@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env
+.env.*
+*.log
+*.osc
+__pycache__/
+.claude/settings.local.json

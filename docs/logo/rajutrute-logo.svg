@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" width="400" height="300" role="img" aria-label="RajutRute">
+  <title>RajutRute</title>
+  <rect width="240" height="180" fill="#FFFFFF"/>
+  <path d="M 60,10 L 60,140 A 30,30 0 0 0 120,140 L 120,40 A 30,30 0 0 1 180,40 L 180,170" fill="none" stroke="#00A64F" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 33.81,14.33 L 184.32,155.89 L 204.00,170.00 L 188.71,151.23 L 38.19,9.67 Z" fill="#00A64F" stroke="#FFFFFF" stroke-width="3" paint-order="stroke"/>
+  <circle cx="33.81" cy="9.94" r="6.5" fill="#00A64F" stroke="#FFFFFF" stroke-width="3" paint-order="stroke"/>
+  <path d="M 120,108.00 L 120,74.00" fill="none" stroke="#FFFFFF" stroke-width="20"/>
+  <path d="M 120,113.00 L 120,69.00" fill="none" stroke="#00A64F" stroke-width="14"/>
+</svg>

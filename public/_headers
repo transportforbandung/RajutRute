@@ -1,0 +1,9 @@
+# Cloudflare Pages response headers. Starting point: NOT tested with the real app yet.
+# Base map: OpenFreeMap (tiles, fonts, icons and style all come from tiles.openfreemap.org; see src/components/basemap.js). Use a separate build for the OSM dev server.
+# Overpass (overpass-api.de): only for "Muat semua halte di sepanjang rute" on the live server, owner's exception of 2026-12-26.
+/*
+  Content-Security-Policy: default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://tiles.openfreemap.org; font-src 'self'; connect-src 'self' https://api.openstreetmap.org https://www.openstreetmap.org https://tiles.openfreemap.org https://overpass-api.de; worker-src 'self' blob:; manifest-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: geolocation=(self), camera=(), microphone=(), payment=()
+  Strict-Transport-Security: max-age=31536000
